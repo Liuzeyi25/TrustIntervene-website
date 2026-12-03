@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="TrustIntervene uses a world model to evaluate recovery actions before execution during real-robot reinforcement learning.">
+  <meta property="og:title" content="TrustIntervene">
+  <meta property="og:description" content="Certified interventions via world modeling for real-robot agentic reinforcement learning.">
+  <meta name="theme-color" content="#ffffff">
+  <title>TrustIntervene | Real-Robot Agentic Reinforcement Learning</title>
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="styles.css?v=author-layout">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="site-nav shell" aria-label="Main navigation">
+      <a class="wordmark" href="#top"><span class="brand-mark" aria-hidden="true"></span>TrustIntervene</a>
+      <div class="nav-links">
+        <a href="#abstract">Abstract</a>
+        <a href="#method">Method</a>
+        <a href="#results">Results</a>
+        <a href="#citation">BibTeX</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero shell" aria-labelledby="paper-title">
+      <h1 id="paper-title"><span class="title-accent">Trust</span>Intervene</h1>
+      <p class="paper-subtitle">Certified Interventions via World Modeling<br class="desktop-break"> for Real-Robot Agentic Reinforcement Learning</p>
+
+      <div class="authors" role="group" aria-label="Authors">
+        <div class="author-row">
+          <span>Zeyi Liu<sup>1,2</sup>,</span>
+          <span>Kexian Li<sup>2</sup>,</span>
+          <span>Yicong Ye<sup>2</sup>,</span>
+          <span>Yudong Lin<sup>2</sup>,</span>
+          <span>Haoyuan Deng<sup>2</sup>,</span>
+          <span>Hongye Cao<sup>3,2</sup>,</span>
+        </div>
+        <div class="author-row">
+          <span>Chunhua Yang<sup>1</sup>,</span>
+          <span>Weihua Gui<sup>1</sup>,</span>
+          <span>Keke Huang<sup>1,†</sup>,</span>
+          <span>Ziwei Wang<sup>2,†</sup></span>
+        </div>
+      </div>
+      <ul class="affiliations" aria-label="Affiliations">
+        <li><sup>1</sup> Central South University</li>
+        <li><sup>2</sup> Nanyang Technological University</li>
+        <li><sup>3</sup> Nanjing University</li>
+      </ul>
+      <p class="author-note"><sup>†</sup> Corresponding authors</p>
+      <div class="university-marks" aria-hidden="true">
+        <img src="assets/csu-horizontal.webp" width="420" height="115" alt="">
+        <img src="assets/ntu-horizontal.webp" width="390" height="140" alt="">
+        <img src="assets/nju-horizontal.webp" width="254" height="79" alt="">
+      </div>
+
+      <div class="resource-links" aria-label="Project resources">
+        <button class="pill" type="button" disabled>arXiv</button>
+        <a class="pill video-link" href="#demo"><span class="play-icon" aria-hidden="true"></span>Video</a>
+      </div>
+    </section>
+
+    <section class="shell demo" id="demo" aria-labelledby="demo-heading">
+      <figure class="video-frame">
+        <div class="video-heading">
+          <h2 id="demo-heading">Real-robot demo</h2>
+          <span>1:24</span>
+        </div>
+        <video id="demo-video" controls playsinline preload="metadata" width="1920" height="1080" poster="assets/demo-poster.webp" aria-labelledby="demo-heading" aria-describedby="demo-description">
+          <source src="assets/trustintervene-demo.mp4" type="video/mp4">
+          <a href="assets/trustintervene-demo.mp4">Open the demo video</a>
+        </video>
+        <div class="chapter-list" id="chapters" hidden aria-label="Video chapters"></div>
+      </figure>
+      <p class="video-caption" id="demo-description">See RoleWorld predictions, the intervention hierarchy in a Cube Insertion episode, retrospective screening of recorded corrections, and real-robot rollouts.</p>
+
+      <dl class="key-results" aria-label="Experiment highlights">
+        <div>
+          <dt>Mean task success rate</dt>
+          <dd>93.8<span>%</span></dd>
+        </div>
+        <div>
+          <dt>Mean human intervention rate</dt>
+          <dd>13.6<span>%</span></dd>
+        </div>
+        <div>
+          <dt>Real-robot manipulation tasks</dt>
+          <dd>6</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="section shell" id="abstract" aria-labelledby="abstract-heading">
+      <div class="section-heading narrow">
+        <h2 id="abstract-heading">Abstract</h2>
+      </div>
+      <div class="prose narrow">
+        <p>Human-in-the-loop reinforcement learning helps robots acquire precise manipulation skills, but training depends on frequent human corrections. Automated intervention agents can take over some of this work. When they execute corrections open-loop, a poor recovery can waste robot interaction, enter the replay buffer, and still require human takeover.</p>
+        <p><strong>TrustIntervene</strong> closes this loop. A training-free hierarchy proposes a recovery, and the action-conditioned world model <strong>RoleWorld</strong> predicts its outcome in a space of task-role masks and metric depth. The agent screens the proposal for improvements in predicted progress or task-role relations and falls back to demonstrated motion when the proposal is rejected. Across six real-robot tasks, TrustIntervene achieves <strong>93.8% mean success</strong> and reduces the mean human intervention rate from <strong>22.6% to 13.6%</strong> versus UniIntervene.</p>
+      </div>
+      <figure class="paper-figure">
+        <a href="assets/overview.webp" target="_blank" rel="noopener" aria-label="Open full-size comparison of open-loop intervention and TrustIntervene">
+          <img src="assets/overview.webp" width="1680" height="540" loading="lazy" alt="Open-loop recovery executes proposals directly. TrustIntervene predicts their consequences with RoleWorld before execution and falls back on rejection.">
+        </a>
+        <figcaption>Open-loop recovery and TrustIntervene’s imagination-based intervention loop.</figcaption>
+      </figure>
+    </section>
+
+    <section class="section section-tinted" id="method" aria-labelledby="method-heading">
+      <div class="shell">
+        <div class="section-heading narrow">
+          <h2 id="method-heading">Method</h2>
+          <p>RoleWorld monitors the policy’s progress and predicts the consequences of the recovery agent’s actions.</p>
+        </div>
+
+        <figure class="paper-figure">
+          <a href="assets/method.webp" target="_blank" rel="noopener" aria-label="Open full-size TrustIntervene pipeline">
+            <img src="assets/method.webp" width="1742" height="984" loading="lazy" alt="TrustIntervene pipeline with a training-free intervention hierarchy, the mask-depth RoleWorld model, the progress-or-relations verifier, and the real-robot reinforcement learning loop.">
+          </a>
+          <figcaption>TrustIntervene integrates a progress trigger, a recovery hierarchy, and a world-model check into online RL.</figcaption>
+        </figure>
+
+        <div class="method-grid">
+          <article>
+            <h3>RoleWorld</h3>
+            <p>RoleWorld predicts the next four frames conditioned on a candidate action chunk. Each role channel stores metric depth for the gripper, object, or target. A progress head scores observed and imagined states relative to the initial frame. The model is pretrained on LIBERO and adapted with 30 real demonstrations per task.</p>
+          </article>
+          <article>
+            <h3>Intervention hierarchy</h3>
+            <p>When progress stalls or drops, L1 identifies the task stage and proposes an in-place correction. L2 rejoins the closest demonstrated motion if L1 is rejected or reaches its budget. L3 allows the human operator to take over.</p>
+          </article>
+          <article>
+            <h3>Imagination-based certification</h3>
+            <p>Before executing an L1 chunk, RoleWorld predicts task progress and the stage-relevant 3D relation. The proposal passes when either predicted progress increases or the relation moves closer to the demonstrated goal. A rejected proposal hands control to L2.</p>
+          </article>
+        </div>
+
+        <details class="disclosure">
+          <summary>Inspect RoleWorld predictions</summary>
+          <figure class="paper-figure">
+            <a href="assets/roleworld.webp" target="_blank" rel="noopener" aria-label="Open full-size RoleWorld comparison">
+              <img src="assets/roleworld.webp" width="1507" height="433" loading="lazy" alt="Observed and predicted task-role masks for Pick and Place and Wipe Whiteboard across world-model variants.">
+            </a>
+            <figcaption>Observed frames and action-conditioned predictions across RoleWorld variants. The corner labels report mask intersection over union against the ground truth.</figcaption>
+          </figure>
+        </details>
+      </div>
+    </section>
+
+    <section class="section shell" id="results" aria-labelledby="results-heading">
+      <div class="section-heading narrow">
+        <h2 id="results-heading">Real-Robot Results</h2>
+        <p>We evaluate on a Franka Research 3 across six manipulation tasks, using 30 demonstrations per task for RoleWorld adaptation and early RL training.</p>
+      </div>
+
+      <div class="task-grid" aria-label="Six manipulation tasks">
+        <figure><img src="assets/pushing-drawer.webp" width="238" height="187" loading="lazy" alt="The gripper pushes the blue knob of a red drawer."><figcaption>Pushing Drawer</figcaption></figure>
+        <figure><img src="assets/cube-insertion.webp" width="237" height="187" loading="lazy" alt="The gripper aligns a metal insert above a black socket."><figcaption>Cube Insertion</figcaption></figure>
+        <figure><img src="assets/wipe-whiteboard.webp" width="241" height="187" loading="lazy" alt="The robot presses an eraser against a whiteboard."><figcaption>Wipe Whiteboard</figcaption></figure>
+        <figure><img src="assets/pick.webp" width="238" height="191" loading="lazy" alt="The gripper holds a cucumber above a plate with an apple."><figcaption>Pick</figcaption></figure>
+        <figure><img src="assets/pick-and-place.webp" width="237" height="191" loading="lazy" alt="The gripper carries a cucumber toward a plate."><figcaption>Pick and Place</figcaption></figure>
+        <figure><img src="assets/assembly.webp" width="241" height="191" loading="lazy" alt="The gripper lowers a yellow ring onto an upright peg."><figcaption>Assembly</figcaption></figure>
+      </div>
+
+      <div class="result-charts" aria-label="Mean results across six tasks">
+        <section class="chart" aria-labelledby="success-chart">
+          <h3 id="success-chart">Task success rate</h3>
+          <p class="chart-unit">Mean across six tasks</p>
+          <dl>
+            <div><dt>HIL-SERL</dt><dd><span class="bar-track" aria-hidden="true"><span style="--bar: 82.3%"></span></span><strong>82.3%</strong></dd></div>
+            <div><dt>UniIntervene</dt><dd><span class="bar-track" aria-hidden="true"><span style="--bar: 89.6%"></span></span><strong>89.6%</strong></dd></div>
+            <div class="ours"><dt>TrustIntervene</dt><dd><span class="bar-track" aria-hidden="true"><span style="--bar: 93.8%"></span></span><strong>93.8%</strong></dd></div>
+          </dl>
+        </section>
+        <section class="chart" aria-labelledby="human-chart">
+          <h3 id="human-chart">Human intervention rate</h3>
+          <p class="chart-unit">Share of training steps under human control</p>
+          <dl>
+            <div><dt>HIL-SERL</dt><dd><span class="bar-track" aria-hidden="true"><span style="--bar: 39.5%"></span></span><strong>39.5%</strong></dd></div>
+            <div><dt>UniIntervene</dt><dd><span class="bar-track" aria-hidden="true"><span style="--bar: 22.6%"></span></span><strong>22.6%</strong></dd></div>
+            <div class="ours"><dt>TrustIntervene</dt><dd><span class="bar-track" aria-hidden="true"><span style="--bar: 13.6%"></span></span><strong>13.6%</strong></dd></div>
+          </dl>
+        </section>
+      </div>
+
+      <details class="disclosure">
+        <summary>View per-task results</summary>
+        <div class="table-scroll" tabindex="0" role="region" aria-label="Per-task comparison table">
+          <table>
+            <caption>Success, human intervention, and agent intervention rates in percent.</caption>
+            <thead>
+              <tr><th scope="col">Method</th><th scope="col">Pushing</th><th scope="col">Insertion</th><th scope="col">Wiping</th><th scope="col">Pick</th><th scope="col">Pick &amp; Place</th><th scope="col">Assembly</th><th scope="col">Mean</th></tr>
+            </thead>
+            <tbody>
+              <tr class="metric-row"><th scope="rowgroup" colspan="8">Task success rate</th></tr>
+              <tr><th scope="row">HIL-SERL</th><td>93.8</td><td>87.5</td><td>81.3</td><td>81.3</td><td>75.0</td><td>75.0</td><td>82.3</td></tr>
+              <tr><th scope="row">UniIntervene</th><td>100.0</td><td>93.8</td><td>93.8</td><td>87.5</td><td>81.3</td><td>81.3</td><td>89.6</td></tr>
+              <tr class="ours"><th scope="row">TrustIntervene</th><td>100.0</td><td>100.0</td><td>100.0</td><td>93.8</td><td>87.5</td><td>81.3</td><td>93.8</td></tr>
+            </tbody>
+            <tbody>
+              <tr class="metric-row"><th scope="rowgroup" colspan="8">Human intervention rate</th></tr>
+              <tr><th scope="row">HIL-SERL</th><td>44.4</td><td>45.9</td><td>22.9</td><td>32.7</td><td>49.5</td><td>41.3</td><td>39.5</td></tr>
+              <tr><th scope="row">UniIntervene</th><td>18.4</td><td>22.1</td><td>18.8</td><td>23.5</td><td>21.0</td><td>31.5</td><td>22.6</td></tr>
+              <tr class="ours"><th scope="row">TrustIntervene</th><td>12.0</td><td>11.9</td><td>15.6</td><td>13.1</td><td>10.8</td><td>18.1</td><td>13.6</td></tr>
+            </tbody>
+            <tbody>
+              <tr class="metric-row"><th scope="rowgroup" colspan="8">Agent intervention rate</th></tr>
+              <tr><th scope="row">UniIntervene</th><td>30.6</td><td>32.3</td><td>25.8</td><td>31.5</td><td>34.0</td><td>32.5</td><td>31.1</td></tr>
+              <tr><th scope="row">TrustIntervene (L1)</th><td>4.9</td><td>27.8</td><td>11.2</td><td>13.9</td><td>17.6</td><td>13.6</td><td>14.8</td></tr>
+              <tr><th scope="row">TrustIntervene (L2)</th><td>33.3</td><td>8.8</td><td>25.2</td><td>7.5</td><td>15.0</td><td>27.0</td><td>19.5</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </details>
+
+      <article class="case-study">
+        <h3>Recovering from a premature grasp</h3>
+        <p>In a representative Pick and Place episode, the gripper closes before reaching the cucumber. L1 reopens the gripper and approaches the object. L2 then completes the grasp and carry along a demonstration, and the run finishes without human takeover.</p>
+        <figure class="paper-figure">
+          <a href="assets/recovery-case.webp" target="_blank" rel="noopener" aria-label="Open full-size Pick and Place comparison">
+            <img src="assets/recovery-case.webp" width="2300" height="804" loading="lazy" alt="Pick and Place keyframes and relation-distance traces for TrustIntervene, UniIntervene, and HIL-SERL.">
+          </a>
+          <figcaption>Keyframes and image-plane distances for one episode per method. The distances track the approach to the cucumber and the carry toward the plate.</figcaption>
+        </figure>
+      </article>
+
+      <div class="evidence-panel">
+        <div>
+          <h3>Intervention quality</h3>
+          <p>Across executed four-action intervention windows, the fraction in which both measured progress and relation quality regressed fell from <strong>12.2% to 5.3%</strong> versus UniIntervene. Episodes with human takeover after an agent intervention fell from <strong>37.0% to 28.2%</strong>.</p>
+          <p>On Cube Insertion, removing certification increased the human intervention rate from <strong>11.9% to 20.8%</strong> in the component ablation.</p>
+        </div>
+        <figure class="paper-figure">
+          <a href="assets/intervention-outcomes.webp" target="_blank" rel="noopener" aria-label="Open full-size intervention outcomes">
+            <img src="assets/intervention-outcomes.webp" width="1515" height="1800" loading="lazy" alt="Progress and relation gains of executed intervention windows, alongside 3D end-effector paths for TrustIntervene and UniIntervene.">
+          </a>
+          <figcaption>Executed interventions positioned by measured progress and relation gains.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="citation" aria-labelledby="citation-heading">
+      <div class="shell citation-shell">
+        <div class="section-heading">
+          <h2 id="citation-heading">BibTeX</h2>
+        </div>
+        <div class="citation-card">
+          <div class="citation-tools">
+            <a href="assets/trustintervene.bib" download>Download BibTeX</a>
+            <button type="button" id="copy-citation" hidden>Copy</button>
+          </div>
+          <pre id="bibtex" tabindex="0"><code>@unpublished{liu_trustintervene,
+  title  = {{TrustIntervene}: Certified Interventions via World Modeling
+            for Real-Robot Agentic Reinforcement Learning},
+  author = {Liu, Zeyi and Li, Kexian and Ye, Yicong and Lin, Yudong and
+            Deng, Haoyuan and Cao, Hongye and Yang, Chunhua and
+            Gui, Weihua and Huang, Keke and Wang, Ziwei},
+  note   = {Manuscript}
+}</code></pre>
+          <span class="visually-hidden" id="copy-status" role="status"></span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="shell site-footer">
+    <span>TrustIntervene</span>
+    <a href="#top">Back to top</a>
+  </footer>
+</body>
+</html>
