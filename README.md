@@ -2,7 +2,7 @@
 
 Project page for **TrustIntervene: Certified Interventions via World Modeling for Real-Robot Agentic Reinforcement Learning**.
 
-[Project website](https://liuzeyi25.github.io/AgenticRL-website/)
+[Project website](https://liuzeyi25.github.io/TrustIntervene-website/)
 
 ## Local preview
 
