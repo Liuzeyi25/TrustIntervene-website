@@ -6,11 +6,11 @@
   <meta name="description" content="TrustIntervene uses a world model to evaluate recovery actions before execution during real-robot reinforcement learning.">
   <meta property="og:title" content="TrustIntervene">
   <meta property="og:description" content="Certified interventions via world modeling for real-robot agentic reinforcement learning.">
-  <meta name="theme-color" content="#ffffff">
+  <meta name="theme-color" content="#f2f0e9">
   <title>TrustIntervene | Real-Robot Agentic Reinforcement Learning</title>
   <link rel="icon" href="assets/favicon.png" type="image/png">
-  <link rel="stylesheet" href="styles.css?v=author-layout">
-  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="styles.css?v=20261214">
+  <script src="script.js?v=20261214" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -18,6 +18,7 @@
     <nav class="site-nav shell" aria-label="Main navigation">
       <a class="wordmark" href="#top"><span class="brand-mark" aria-hidden="true"></span>TrustIntervene</a>
       <div class="nav-links">
+        <a href="#demo">Demo</a>
         <a href="#abstract">Abstract</a>
         <a href="#method">Method</a>
         <a href="#results">Results</a>
@@ -28,94 +29,135 @@
 
   <main id="main">
     <section class="hero shell" aria-labelledby="paper-title">
-      <h1 id="paper-title"><span class="title-accent">Trust</span>Intervene</h1>
-      <p class="paper-subtitle">Certified Interventions via World Modeling<br class="desktop-break"> for Real-Robot Agentic Reinforcement Learning</p>
+      <div class="hero-layout">
+        <div class="hero-copy">
+          <h1 id="paper-title"><span class="title-accent">Trust</span>Intervene</h1>
+          <p class="paper-subtitle">Certified Interventions via World Modeling for&nbsp;Real-Robot Agentic Reinforcement Learning</p>
+          <p class="hero-intro">A recovery agent proposes a correction. A world model predicts the outcome before the robot acts.</p>
 
-      <div class="authors" role="group" aria-label="Authors">
-        <div class="author-row">
-          <span>Zeyi Liu<sup>1,2</sup>,</span>
-          <span>Kexian Li<sup>2</sup>,</span>
-          <span>Yicong Ye<sup>2</sup>,</span>
-          <span>Yudong Lin<sup>2</sup>,</span>
-          <span>Haoyuan Deng<sup>2</sup>,</span>
-          <span>Hongye Cao<sup>3,2</sup>,</span>
+          <div class="resource-links" aria-label="Project resources">
+            <button class="pill" type="button" disabled>arXiv</button>
+            <a class="pill video-link" href="#demo"><span class="play-icon" aria-hidden="true"></span>Video</a>
+          </div>
+
+          <dl class="key-results" aria-label="Experiment highlights">
+            <div>
+              <dt>Mean success rate</dt>
+              <dd>93.8<span>%</span></dd>
+            </div>
+            <div>
+              <dt>Human intervention rate</dt>
+              <dd>13.6<span>%</span></dd>
+            </div>
+            <div>
+              <dt>Real-robot tasks</dt>
+              <dd>6</dd>
+            </div>
+          </dl>
         </div>
-        <div class="author-row">
-          <span>Chunhua Yang<sup>1</sup>,</span>
-          <span>Weihua Gui<sup>1</sup>,</span>
-          <span>Keke Huang<sup>1,†</sup>,</span>
-          <span>Ziwei Wang<sup>2,†</sup></span>
-        </div>
-      </div>
-      <ul class="affiliations" aria-label="Affiliations">
-        <li><sup>1</sup> Central South University</li>
-        <li><sup>2</sup> Nanyang Technological University</li>
-        <li><sup>3</sup> Nanjing University</li>
-      </ul>
-      <p class="author-note"><sup>†</sup> Corresponding authors</p>
-      <div class="university-marks" aria-hidden="true">
-        <img src="assets/csu-horizontal.webp" width="420" height="115" alt="">
-        <img src="assets/ntu-horizontal.webp" width="390" height="140" alt="">
-        <img src="assets/nju-horizontal.webp" width="254" height="79" alt="">
+        <section class="demo" id="demo" aria-labelledby="demo-heading">
+          <figure class="video-frame">
+            <div class="video-heading">
+              <h2 id="demo-heading">Real-robot demo</h2>
+              <span>1:24</span>
+            </div>
+            <video id="demo-video" controls playsinline preload="metadata" width="1920" height="1080" poster="assets/demo-cover.webp" aria-labelledby="demo-heading" aria-describedby="demo-description">
+              <source src="assets/trustintervene-demo.mp4" type="video/mp4">
+              <a href="assets/trustintervene-demo.mp4">Open the demo video</a>
+            </video>
+            <div class="chapter-list" id="chapters" hidden aria-label="Video chapters"></div>
+          </figure>
+          <p class="video-caption" id="demo-description">See RoleWorld predictions, the intervention hierarchy in a Cube Insertion episode, retrospective screening of recorded corrections, and real-robot rollouts.</p>
+        </section>
       </div>
 
-      <div class="resource-links" aria-label="Project resources">
-        <button class="pill" type="button" disabled>arXiv</button>
-        <a class="pill video-link" href="#demo"><span class="play-icon" aria-hidden="true"></span>Video</a>
+      <div class="credit-band">
+        <div class="authors" role="group" aria-label="Authors">
+          <div class="author-row">
+            <span>Zeyi Liu<sup>1,2</sup>,</span>
+            <span>Kexian Li<sup>2</sup>,</span>
+            <span>Yicong Ye<sup>2</sup>,</span>
+            <span>Yudong Lin<sup>2</sup>,</span>
+            <span>Haoyuan Deng<sup>2</sup>,</span>
+            <span>Hongye Cao<sup>3,2</sup>,</span>
+          </div>
+          <div class="author-row">
+            <span>Chunhua Yang<sup>1</sup>,</span>
+            <span>Weihua Gui<sup>1</sup>,</span>
+            <span>Keke Huang<sup>1,†</sup>,</span>
+            <span>Ziwei Wang<sup>2,†</sup></span>
+          </div>
+        </div>
+        <ul class="affiliations" aria-label="Affiliations">
+          <li><sup>1</sup> Central South University</li>
+          <li><sup>2</sup> Nanyang Technological University</li>
+          <li><sup>3</sup> Nanjing University</li>
+        </ul>
+        <p class="author-note"><sup>†</sup> Corresponding authors</p>
+        <div class="university-marks" aria-hidden="true">
+          <img src="assets/csu-horizontal.webp" width="420" height="115" alt="">
+          <img src="assets/ntu-horizontal.webp" width="390" height="140" alt="">
+          <img src="assets/nju-horizontal.webp" width="254" height="79" alt="">
+        </div>
       </div>
     </section>
 
-    <section class="shell demo" id="demo" aria-labelledby="demo-heading">
-      <figure class="video-frame">
-        <div class="video-heading">
-          <h2 id="demo-heading">Real-robot demo</h2>
-          <span>1:24</span>
-        </div>
-        <video id="demo-video" controls playsinline preload="metadata" width="1920" height="1080" poster="assets/demo-poster.webp" aria-labelledby="demo-heading" aria-describedby="demo-description">
-          <source src="assets/trustintervene-demo.mp4" type="video/mp4">
-          <a href="assets/trustintervene-demo.mp4">Open the demo video</a>
-        </video>
-        <div class="chapter-list" id="chapters" hidden aria-label="Video chapters"></div>
-      </figure>
-      <p class="video-caption" id="demo-description">See RoleWorld predictions, the intervention hierarchy in a Cube Insertion episode, retrospective screening of recorded corrections, and real-robot rollouts.</p>
-
-      <dl class="key-results" aria-label="Experiment highlights">
-        <div>
-          <dt>Mean task success rate</dt>
-          <dd>93.8<span>%</span></dd>
-        </div>
-        <div>
-          <dt>Mean human intervention rate</dt>
-          <dd>13.6<span>%</span></dd>
-        </div>
-        <div>
-          <dt>Real-robot manipulation tasks</dt>
-          <dd>6</dd>
-        </div>
-      </dl>
-    </section>
-
-    <section class="section shell" id="abstract" aria-labelledby="abstract-heading">
-      <div class="section-heading narrow">
-        <h2 id="abstract-heading">Abstract</h2>
+    <section class="section shell" aria-labelledby="demo-highlights">
+      <div class="section-heading">
+        <h2 id="demo-highlights">Inside the demo</h2>
       </div>
-      <div class="prose narrow">
-        <p>Human-in-the-loop reinforcement learning helps robots acquire precise manipulation skills, but training depends on frequent human corrections. Automated intervention agents can take over some of this work. When they execute corrections open-loop, a poor recovery can waste robot interaction, enter the replay buffer, and still require human takeover.</p>
-        <p><strong>TrustIntervene</strong> closes this loop. A training-free hierarchy proposes a recovery, and the action-conditioned world model <strong>RoleWorld</strong> predicts its outcome in a space of task-role masks and metric depth. The agent screens the proposal for improvements in predicted progress or task-role relations and falls back to demonstrated motion when the proposal is rejected. Across six real-robot tasks, TrustIntervene achieves <strong>93.8% mean success</strong> and reduces the mean human intervention rate from <strong>22.6% to 13.6%</strong> versus UniIntervene.</p>
-      </div>
-      <figure class="paper-figure">
-        <a href="assets/overview.webp" target="_blank" rel="noopener" aria-label="Open full-size comparison of open-loop intervention and TrustIntervene">
-          <img src="assets/overview.webp" width="1680" height="540" loading="lazy" alt="Open-loop recovery executes proposals directly. TrustIntervene predicts their consequences with RoleWorld before execution and falls back on rejection.">
+      <div class="demo-gallery">
+        <a class="clip-card" href="assets/trustintervene-demo.mp4#t=12" data-start="12">
+          <span class="clip-media">
+            <img src="assets/roleworld-preview.webp" width="640" height="312" loading="lazy" alt="">
+            <span class="clip-play" aria-hidden="true"></span>
+          </span>
+          <span class="clip-label"><strong>World-model prediction</strong><span>0:12</span></span>
         </a>
-        <figcaption>Open-loop recovery and TrustIntervene’s imagination-based intervention loop.</figcaption>
-      </figure>
+        <a class="clip-card" href="assets/trustintervene-demo.mp4#t=32" data-start="32">
+          <span class="clip-media">
+            <img src="assets/recovery-preview.webp" width="640" height="312" loading="lazy" alt="">
+            <span class="clip-play" aria-hidden="true"></span>
+          </span>
+          <span class="clip-label"><strong>Cube insertion recovery</strong><span>0:32</span></span>
+        </a>
+        <a class="clip-card" href="assets/trustintervene-demo.mp4#t=68" data-start="68">
+          <span class="clip-media">
+            <img src="assets/rollout-preview.webp" width="640" height="308" loading="lazy" alt="">
+            <span class="clip-play" aria-hidden="true"></span>
+          </span>
+          <span class="clip-label"><strong>Real-robot lab footage</strong><span>1:08</span></span>
+        </a>
+      </div>
     </section>
 
-    <section class="section section-tinted" id="method" aria-labelledby="method-heading">
+    <section class="section section-tinted" id="abstract" aria-labelledby="abstract-heading">
       <div class="shell">
-        <div class="section-heading narrow">
-          <h2 id="method-heading">Method</h2>
-          <p>RoleWorld monitors the policy’s progress and predicts the consequences of the recovery agent’s actions.</p>
+        <div class="section-intro">
+          <div class="section-heading">
+            <h2 id="abstract-heading">Abstract</h2>
+          </div>
+          <div class="prose">
+            <p>Human-in-the-loop reinforcement learning helps robots acquire precise manipulation skills, but training depends on frequent human corrections. Automated intervention agents can take over some of this work. When they execute corrections open-loop, a poor recovery can waste robot interaction, enter the replay buffer, and still require human takeover.</p>
+            <p><strong>TrustIntervene</strong> closes this loop. A training-free hierarchy proposes a recovery, and the action-conditioned world model <strong>RoleWorld</strong> predicts its outcome in a space of task-role masks and metric depth. The agent screens the proposal for improvements in predicted progress or task-role relations and falls back to demonstrated motion when the proposal is rejected. Across six real-robot tasks, TrustIntervene achieves <strong>93.8% mean success</strong> and reduces the mean human intervention rate from <strong>22.6% to 13.6%</strong> versus UniIntervene.</p>
+          </div>
+        </div>
+        <figure class="paper-figure">
+          <a href="assets/overview.webp" target="_blank" rel="noopener" aria-label="Open full-size comparison of open-loop intervention and TrustIntervene">
+            <img src="assets/overview.webp" width="1680" height="540" loading="lazy" alt="Open-loop recovery executes proposals directly. TrustIntervene predicts their consequences with RoleWorld before execution and falls back on rejection.">
+          </a>
+          <figcaption>Open-loop recovery and TrustIntervene’s imagination-based intervention loop.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="method" aria-labelledby="method-heading">
+      <div class="shell">
+        <div class="section-intro">
+          <div class="section-heading">
+            <h2 id="method-heading">Method</h2>
+          </div>
+          <p class="section-lead">RoleWorld monitors the policy’s progress and predicts the consequences of the recovery agent’s actions.</p>
         </div>
 
         <figure class="paper-figure">
@@ -153,18 +195,11 @@
     </section>
 
     <section class="section shell" id="results" aria-labelledby="results-heading">
-      <div class="section-heading narrow">
-        <h2 id="results-heading">Real-Robot Results</h2>
-        <p>We evaluate on a Franka Research 3 across six manipulation tasks, using 30 demonstrations per task for RoleWorld adaptation and early RL training.</p>
-      </div>
-
-      <div class="task-grid" aria-label="Six manipulation tasks">
-        <figure><img src="assets/pushing-drawer.webp" width="238" height="187" loading="lazy" alt="The gripper pushes the blue knob of a red drawer."><figcaption>Pushing Drawer</figcaption></figure>
-        <figure><img src="assets/cube-insertion.webp" width="237" height="187" loading="lazy" alt="The gripper aligns a metal insert above a black socket."><figcaption>Cube Insertion</figcaption></figure>
-        <figure><img src="assets/wipe-whiteboard.webp" width="241" height="187" loading="lazy" alt="The robot presses an eraser against a whiteboard."><figcaption>Wipe Whiteboard</figcaption></figure>
-        <figure><img src="assets/pick.webp" width="238" height="191" loading="lazy" alt="The gripper holds a cucumber above a plate with an apple."><figcaption>Pick</figcaption></figure>
-        <figure><img src="assets/pick-and-place.webp" width="237" height="191" loading="lazy" alt="The gripper carries a cucumber toward a plate."><figcaption>Pick and Place</figcaption></figure>
-        <figure><img src="assets/assembly.webp" width="241" height="191" loading="lazy" alt="The gripper lowers a yellow ring onto an upright peg."><figcaption>Assembly</figcaption></figure>
+      <div class="section-intro">
+        <div class="section-heading">
+          <h2 id="results-heading">Real-Robot Results</h2>
+        </div>
+        <p class="section-lead">We evaluate on a Franka Research 3 across six manipulation tasks, using 30 demonstrations per task for RoleWorld adaptation and early RL training.</p>
       </div>
 
       <div class="result-charts" aria-label="Mean results across six tasks">
@@ -186,6 +221,16 @@
             <div class="ours"><dt>TrustIntervene</dt><dd><span class="bar-track" aria-hidden="true"><span style="--bar: 13.6%"></span></span><strong>13.6%</strong></dd></div>
           </dl>
         </section>
+      </div>
+
+      <h3 class="gallery-heading">Six manipulation tasks</h3>
+      <div class="task-grid" aria-label="Six manipulation tasks">
+        <figure><img src="assets/pushing-drawer.webp" width="238" height="187" loading="lazy" alt="The gripper pushes the blue knob of a red drawer."><figcaption>Pushing Drawer</figcaption></figure>
+        <figure><img src="assets/cube-insertion.webp" width="237" height="187" loading="lazy" alt="The gripper aligns a metal insert above a black socket."><figcaption>Cube Insertion</figcaption></figure>
+        <figure><img src="assets/wipe-whiteboard.webp" width="241" height="187" loading="lazy" alt="The robot presses an eraser against a whiteboard."><figcaption>Wipe Whiteboard</figcaption></figure>
+        <figure><img src="assets/pick.webp" width="238" height="191" loading="lazy" alt="The gripper holds a cucumber above a plate with an apple."><figcaption>Pick</figcaption></figure>
+        <figure><img src="assets/pick-and-place.webp" width="237" height="191" loading="lazy" alt="The gripper carries a cucumber toward a plate."><figcaption>Pick and Place</figcaption></figure>
+        <figure><img src="assets/assembly.webp" width="241" height="191" loading="lazy" alt="The gripper lowers a yellow ring onto an upright peg."><figcaption>Assembly</figcaption></figure>
       </div>
 
       <details class="disclosure">

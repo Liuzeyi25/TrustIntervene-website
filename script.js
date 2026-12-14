@@ -9,6 +9,11 @@ const chapters = [
   { seconds: 68, label: 'Lab footage' },
 ];
 
+function playChapter(seconds) {
+  video.currentTime = seconds;
+  video.play().catch(() => video.focus());
+}
+
 const chapterButtons = chapters.map(({ seconds, label }) => {
   const button = document.createElement('button');
   button.type = 'button';
@@ -19,15 +24,24 @@ const chapterButtons = chapters.map(({ seconds, label }) => {
   const minutes = Math.floor(seconds / 60);
   time.textContent = `${minutes}:${String(seconds % 60).padStart(2, '0')}`;
   button.append(time, ' ', label);
-  button.addEventListener('click', () => {
-    video.currentTime = seconds;
-    video.play().catch(() => {
-      video.focus();
-    });
-  });
+  button.addEventListener('click', () => playChapter(seconds));
 
   chapterList.append(button);
   return button;
+});
+
+document.querySelectorAll('.clip-card[data-start]').forEach(link => {
+  link.addEventListener('click', event => {
+    if (event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
+    event.preventDefault();
+    if (location.hash === '#demo') {
+      video.closest('.demo').scrollIntoView();
+    } else {
+      location.hash = 'demo';
+    }
+    video.focus({ preventScroll: true });
+    playChapter(Number(link.dataset.start));
+  });
 });
 
 function updateChapter() {
