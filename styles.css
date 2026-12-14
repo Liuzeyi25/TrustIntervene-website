@@ -1,4 +1,12 @@
 @font-face {
+  font-family: "Source Serif 4";
+  src: url("assets/fonts/source-serif-4-latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+@font-face {
   font-family: Inter;
   src: url("assets/fonts/inter-latin.woff2") format("woff2");
   font-style: normal;
@@ -107,12 +115,13 @@ sup { line-height: 0; }
   align-items: center;
 }
 .hero h1 {
-  font-size: clamp(2.38rem, 5.25vw, 5.05rem);
-  font-weight: 790;
-  letter-spacing: -.052em;
-  line-height: 1.02;
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(2.38rem, 5.25vw, 4.65rem);
+  font-weight: 570;
+  letter-spacing: .009em;
+  line-height: 1.12;
 }
-.title-accent { color: var(--green); }
+.title-accent { color: var(--green); margin-inline-end: .1em; }
 @supports (background-clip: text) or (-webkit-background-clip: text) {
   .title-accent {
     color: transparent;
@@ -127,8 +136,8 @@ sup { line-height: 0; }
   color: var(--ink);
   font-size: clamp(1.12rem, 2.1vw, 1.57rem);
   line-height: 1.32;
-  font-weight: 560;
-  letter-spacing: -.02em;
+  font-weight: 480;
+  letter-spacing: normal;
   text-wrap: balance;
 }
 .hero-intro { max-width: 28rem; margin-top: 1rem; font-size: 1rem; }
@@ -433,7 +442,7 @@ pre:focus-visible { outline-offset: -4px; }
 
 @media (max-width: 920px) {
   .hero-layout { grid-template-columns: minmax(0, 1fr); }
-  .hero h1 { font-size: clamp(2.38rem, 8.3vw, 4.8rem); }
+  .hero h1 { font-size: clamp(2.38rem, 8.3vw, 4.65rem); }
   .key-results { max-width: 34rem; }
   .credit-band { margin-top: 1.9rem; }
   .result-charts, .citation-shell { grid-template-columns: minmax(0, 1fr); }
