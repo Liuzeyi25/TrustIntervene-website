@@ -310,15 +310,10 @@ sup { line-height: 0; }
 .clip-label > span { color: var(--muted); font-family: var(--mono); font-size: .825rem; white-space: nowrap; }
 
 .paper-figure { min-width: 0; }
-.paper-figure a {
-  display: block;
-  padding: clamp(.45rem, 1.6vw, 1.2rem);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  background: #fff;
-}
-.paper-figure a:hover { border-color: var(--green); }
-.paper-figure img { width: 100%; }
+.paper-figure a { display: block; }
+/* Let the paper's white canvas take on the color of its section. */
+.paper-figure img { width: 100%; mix-blend-mode: multiply; }
+.paper-figure a:hover + figcaption { color: var(--green); }
 .paper-figure figcaption { margin: .6rem 0 0; color: var(--muted); font-size: .875rem; }
 .method-grid {
   display: grid;
@@ -344,7 +339,14 @@ sup { line-height: 0; }
 .disclosure summary { padding: .8rem 1rem; color: var(--green-deep); font-weight: 660; cursor: pointer; }
 .disclosure[open] summary { border-bottom: 1px solid var(--line); }
 .disclosure > .paper-figure { padding: 1rem; }
-.disclosure > .paper-figure a { padding: .35rem; border-radius: .35rem; }
+.disclosure > .paper-figure a {
+  padding: .35rem;
+  border: 1px solid var(--line);
+  border-radius: .35rem;
+  background: #fff;
+}
+.disclosure > .paper-figure a:hover { border-color: var(--green); }
+.disclosure > .paper-figure img { mix-blend-mode: normal; }
 
 #results { border-top: 1px solid var(--line); }
 .gallery-heading { margin-top: 2.15rem; margin-bottom: .95rem; }
@@ -458,4 +460,5 @@ pre:focus-visible { outline-offset: -4px; }
 }
 @media (forced-colors: active) {
   .title-accent { color: CanvasText; background: none; }
+  .paper-figure img { mix-blend-mode: normal; }
 }
