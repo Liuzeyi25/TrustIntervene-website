@@ -91,12 +91,17 @@ sup { line-height: 0; }
   text-align: center;
 }
 .hero h1 {
+  font-family: Inter, sans-serif;
   font-size: clamp(2.25rem, 9.5vw, 4.15rem);
-  font-weight: 610;
+  font-weight: 685;
   line-height: 1.08;
   white-space: nowrap;
 }
-.title-accent { color: var(--green); margin-inline-end: .075em; }
+.title-accent {
+  color: var(--green);
+  font-weight: 750;
+  margin-inline-end: .018em;
+}
 @supports (background-clip: text) or (-webkit-background-clip: text) {
   .title-accent {
     color: transparent;
