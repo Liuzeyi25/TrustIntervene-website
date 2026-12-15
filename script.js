@@ -14,6 +14,11 @@ function playChapter(seconds) {
   video.play().catch(() => video.focus());
 }
 
+document.querySelector('.video-link').addEventListener('click', event => {
+  if (event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
+  video.play().catch(() => video.focus({ preventScroll: true }));
+});
+
 const chapterButtons = chapters.map(({ seconds, label }) => {
   const button = document.createElement('button');
   button.type = 'button';
@@ -30,19 +35,50 @@ const chapterButtons = chapters.map(({ seconds, label }) => {
   return button;
 });
 
-document.querySelectorAll('.clip-card[data-start]').forEach(link => {
-  link.addEventListener('click', event => {
-    if (event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
-    event.preventDefault();
-    if (location.hash === '#demo') {
-      video.closest('.demo').scrollIntoView();
-    } else {
-      location.hash = 'demo';
-    }
-    video.focus({ preventScroll: true });
-    playChapter(Number(link.dataset.start));
+const reel = document.querySelector('#rollouts');
+const clips = [...reel.querySelectorAll('video')];
+const toggle = document.querySelector('.reel-controls button');
+const motion = matchMedia('(prefers-reduced-motion: reduce)');
+let playReel = !motion.matches;
+let inView = false;
+
+function syncReel() {
+  const playing = inView && !document.hidden && video.paused && playReel;
+  toggle.textContent = playing ? 'Pause clips' : 'Play clips';
+  toggle.classList.toggle('playing', playing);
+  if (!playing) {
+    clips.forEach(clip => {
+      if (!clip.paused) clip.pause();
+    });
+    return;
+  }
+  Promise.all(clips.map(clip => clip.play())).catch(error => {
+    if (error.name === 'AbortError') return;
+    playReel = false;
+    syncReel();
   });
+}
+
+toggle.hidden = false;
+toggle.addEventListener('click', () => {
+  playReel = !toggle.classList.contains('playing');
+  if (playReel) {
+    video.pause();
+    if (!inView) reel.scrollIntoView({ block: 'center' });
+  }
+  syncReel();
 });
+new IntersectionObserver(([entry]) => {
+  inView = entry.isIntersecting;
+  syncReel();
+}).observe(reel);
+motion.addEventListener('change', () => {
+  playReel = !motion.matches;
+  syncReel();
+});
+document.addEventListener('visibilitychange', syncReel);
+video.addEventListener('play', syncReel);
+video.addEventListener('pause', syncReel);
 
 function updateChapter() {
   const active = chapters.findLastIndex(({ seconds }) => seconds <= video.currentTime);

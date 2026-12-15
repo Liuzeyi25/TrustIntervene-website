@@ -6,73 +6,20 @@
   <meta name="description" content="TrustIntervene uses a world model to evaluate recovery actions before execution during real-robot reinforcement learning.">
   <meta property="og:title" content="TrustIntervene">
   <meta property="og:description" content="Certified interventions via world modeling for real-robot agentic reinforcement learning.">
-  <meta name="theme-color" content="#f2f0e9">
+  <meta name="theme-color" content="#ffffff">
   <title>TrustIntervene | Real-Robot Agentic Reinforcement Learning</title>
   <link rel="icon" href="assets/favicon.png" type="image/png">
-  <link rel="preload" as="font" href="assets/fonts/source-serif-4-latin.woff2" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=20261214-serif">
-  <script src="script.js?v=20261214" defer></script>
+  <link rel="preload" as="font" href="assets/fonts/google-sans-latin.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css?v=20261215">
+  <script src="script.js?v=20261215" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <nav class="site-nav shell" aria-label="Main navigation">
-      <a class="wordmark" href="#top"><span class="brand-mark" aria-hidden="true"></span>TrustIntervene</a>
-      <div class="nav-links">
-        <a href="#demo">Demo</a>
-        <a href="#abstract">Abstract</a>
-        <a href="#method">Method</a>
-        <a href="#results">Results</a>
-        <a href="#citation">BibTeX</a>
-      </div>
-    </nav>
-  </header>
-
   <main id="main">
-    <section class="hero shell" aria-labelledby="paper-title">
-      <div class="hero-layout">
-        <div class="hero-copy">
-          <h1 id="paper-title"><span class="title-accent">Trust</span>Intervene</h1>
-          <p class="paper-subtitle">Certified Interventions via World Modeling for&nbsp;Real-Robot Agentic Reinforcement Learning</p>
-          <p class="hero-intro">A recovery agent proposes a correction. A world model predicts the outcome before the robot acts.</p>
-
-          <div class="resource-links" aria-label="Project resources">
-            <button class="pill" type="button" disabled>arXiv</button>
-            <a class="pill video-link" href="#demo"><span class="play-icon" aria-hidden="true"></span>Video</a>
-          </div>
-
-          <dl class="key-results" aria-label="Experiment highlights">
-            <div>
-              <dt>Mean success rate</dt>
-              <dd>93.8<span>%</span></dd>
-            </div>
-            <div>
-              <dt>Human intervention rate</dt>
-              <dd>13.6<span>%</span></dd>
-            </div>
-            <div>
-              <dt>Real-robot tasks</dt>
-              <dd>6</dd>
-            </div>
-          </dl>
-        </div>
-        <section class="demo" id="demo" aria-labelledby="demo-heading">
-          <figure class="video-frame">
-            <div class="video-heading">
-              <h2 id="demo-heading">Real-robot demo</h2>
-              <span>1:24</span>
-            </div>
-            <video id="demo-video" controls playsinline preload="metadata" width="1920" height="1080" poster="assets/demo-cover.webp" aria-labelledby="demo-heading" aria-describedby="demo-description">
-              <source src="assets/trustintervene-demo.mp4" type="video/mp4">
-              <a href="assets/trustintervene-demo.mp4">Open the demo video</a>
-            </video>
-            <div class="chapter-list" id="chapters" hidden aria-label="Video chapters"></div>
-          </figure>
-          <p class="video-caption" id="demo-description">See RoleWorld predictions, the intervention hierarchy in a Cube Insertion episode, retrospective screening of recorded corrections, and real-robot rollouts.</p>
-        </section>
-      </div>
-
-      <div class="credit-band">
+    <section class="hero" aria-labelledby="paper-title">
+      <div class="shell">
+        <h1 id="paper-title"><span class="title-accent">Trust</span>Intervene</h1>
+        <p class="paper-subtitle">Certified Interventions via World Modeling<br> for Real-Robot Agentic Reinforcement Learning</p>
         <div class="authors" role="group" aria-label="Authors">
           <div class="author-row">
             <span>Zeyi Liu<sup>1,2</sup>,</span>
@@ -89,48 +36,48 @@
             <span>Ziwei Wang<sup>2,†</sup></span>
           </div>
         </div>
-        <ul class="affiliations" aria-label="Affiliations">
-          <li><sup>1</sup> Central South University</li>
-          <li><sup>2</sup> Nanyang Technological University</li>
-          <li><sup>3</sup> Nanjing University</li>
-        </ul>
         <p class="author-note"><sup>†</sup> Corresponding authors</p>
-        <div class="university-marks" aria-hidden="true">
-          <img src="assets/csu-horizontal.webp" width="420" height="115" alt="">
-          <img src="assets/ntu-horizontal.webp" width="390" height="140" alt="">
-          <img src="assets/nju-horizontal.webp" width="254" height="79" alt="">
+        <ul class="university-marks" aria-label="Affiliations">
+          <li><sup>1</sup><img src="assets/csu-horizontal.webp" width="420" height="115" alt="Central South University"></li>
+          <li><sup>2</sup><img src="assets/ntu-horizontal.webp" width="390" height="140" alt="Nanyang Technological University"></li>
+          <li><sup>3</sup><img src="assets/nju-horizontal.webp" width="254" height="79" alt="Nanjing University"></li>
+        </ul>
+        <div class="resource-links" role="group" aria-label="Project resources">
+          <button class="pill" type="button" disabled>
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M6 2.5h8l5 5v14H6a1 1 0 0 1-1-1v-17a1 1 0 0 1 1-1Z"/><path d="M14 3v5h5M9 12h6M9 16h6"/></svg>
+            arXiv
+          </button>
+          <a class="pill video-link" href="#demo">
+            <svg viewBox="0 0 20 20" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M4 3.5a1 1 0 0 1 1.51-.86l11 6.5a1 1 0 0 1 0 1.72l-11 6.5A1 1 0 0 1 4 16.5Z"/></svg>
+            Video
+          </a>
+        </div>
+        <div class="rollouts" id="rollouts" role="group" aria-label="Six real-robot demonstrations">
+          <figure>
+            <video muted playsinline loop disablepictureinpicture preload="none" width="1152" height="548" poster="assets/rollouts-precision.webp" aria-label="Cube insertion, pushing a drawer, and wiping a whiteboard" src="assets/rollouts-precision.mp4"></video>
+            <figcaption><span>Cube Insertion</span><span>Pushing Drawer</span><span>Wipe Whiteboard</span></figcaption>
+          </figure>
+          <figure>
+            <video muted playsinline loop disablepictureinpicture preload="none" width="1152" height="548" poster="assets/rollouts-manipulation.webp" aria-label="Picking, picking and placing, and assembly" src="assets/rollouts-manipulation.mp4"></video>
+            <figcaption><span>Pick</span><span>Pick and Place</span><span>Assembly</span></figcaption>
+          </figure>
+        </div>
+        <div class="reel-controls">
+          <button type="button" aria-controls="rollouts" hidden>Play clips</button>
         </div>
       </div>
     </section>
 
-    <section class="section shell" aria-labelledby="demo-highlights">
-      <div class="section-heading">
-        <h2 id="demo-highlights">Inside the demo</h2>
+    <nav class="site-nav" aria-label="On this page">
+      <div class="nav-links">
+        <a href="#top">Top</a>
+        <a href="#abstract">Abstract</a>
+        <a href="#demo">Video</a>
+        <a href="#method">Method</a>
+        <a href="#results">Results</a>
+        <a href="#citation">BibTeX</a>
       </div>
-      <div class="demo-gallery">
-        <a class="clip-card" href="assets/trustintervene-demo.mp4#t=12" data-start="12">
-          <span class="clip-media">
-            <img src="assets/roleworld-preview.webp" width="640" height="312" loading="lazy" alt="">
-            <span class="clip-play" aria-hidden="true"></span>
-          </span>
-          <span class="clip-label"><strong>World-model prediction</strong><span>0:12</span></span>
-        </a>
-        <a class="clip-card" href="assets/trustintervene-demo.mp4#t=32" data-start="32">
-          <span class="clip-media">
-            <img src="assets/recovery-preview.webp" width="640" height="312" loading="lazy" alt="">
-            <span class="clip-play" aria-hidden="true"></span>
-          </span>
-          <span class="clip-label"><strong>Cube insertion recovery</strong><span>0:32</span></span>
-        </a>
-        <a class="clip-card" href="assets/trustintervene-demo.mp4#t=68" data-start="68">
-          <span class="clip-media">
-            <img src="assets/rollout-preview.webp" width="640" height="308" loading="lazy" alt="">
-            <span class="clip-play" aria-hidden="true"></span>
-          </span>
-          <span class="clip-label"><strong>Real-robot lab footage</strong><span>1:08</span></span>
-        </a>
-      </div>
-    </section>
+    </nav>
 
     <section class="section section-tinted" id="abstract" aria-labelledby="abstract-heading">
       <div class="shell">
@@ -144,12 +91,24 @@
           </div>
         </div>
         <figure class="paper-figure">
-          <a href="assets/overview.webp" target="_blank" rel="noopener" aria-label="Open full-size comparison of open-loop intervention and TrustIntervene">
-            <img src="assets/overview.webp" width="1680" height="540" loading="lazy" alt="Open-loop recovery executes proposals directly. TrustIntervene predicts their consequences with RoleWorld before execution and falls back on rejection.">
-          </a>
+          <img src="assets/overview.webp" width="1680" height="540" loading="lazy" alt="Open-loop recovery executes proposals directly. TrustIntervene predicts their consequences with RoleWorld before execution and falls back on rejection.">
           <figcaption>Open-loop recovery and TrustIntervene’s imagination-based intervention loop.</figcaption>
         </figure>
       </div>
+    </section>
+
+    <section class="demo section shell" id="demo" aria-labelledby="demo-heading">
+      <div class="section-heading">
+        <h2 id="demo-heading">Project Video</h2>
+      </div>
+      <figure class="video-frame">
+        <video id="demo-video" controls playsinline preload="metadata" width="1920" height="1080" poster="assets/demo-cover.webp" aria-labelledby="demo-heading" aria-describedby="demo-description">
+          <source src="assets/trustintervene-demo.mp4" type="video/mp4">
+          <a href="assets/trustintervene-demo.mp4">Open the demo video</a>
+        </video>
+        <div class="chapter-list" id="chapters" hidden aria-label="Video chapters"></div>
+      </figure>
+      <p class="visually-hidden" id="demo-description">See RoleWorld predictions, the intervention hierarchy in a Cube Insertion episode, retrospective screening of recorded corrections, and real-robot rollouts.</p>
     </section>
 
     <section class="section" id="method" aria-labelledby="method-heading">
@@ -162,9 +121,7 @@
         </div>
 
         <figure class="paper-figure">
-          <a href="assets/method.webp" target="_blank" rel="noopener" aria-label="Open full-size TrustIntervene pipeline">
-            <img src="assets/method.webp" width="1742" height="984" loading="lazy" alt="TrustIntervene pipeline with a training-free intervention hierarchy, the mask-depth RoleWorld model, the progress-or-relations verifier, and the real-robot reinforcement learning loop.">
-          </a>
+          <img src="assets/method.webp" width="1742" height="984" loading="lazy" alt="TrustIntervene pipeline with a training-free intervention hierarchy, the mask-depth RoleWorld model, the progress-or-relations verifier, and the real-robot reinforcement learning loop.">
           <figcaption>TrustIntervene integrates a progress trigger, a recovery hierarchy, and a world-model check into online RL.</figcaption>
         </figure>
 
@@ -186,111 +143,107 @@
         <details class="disclosure">
           <summary>Inspect RoleWorld predictions</summary>
           <figure class="paper-figure">
-            <a href="assets/roleworld.webp" target="_blank" rel="noopener" aria-label="Open full-size RoleWorld comparison">
-              <img src="assets/roleworld.webp" width="1507" height="433" loading="lazy" alt="Observed and predicted task-role masks for Pick and Place and Wipe Whiteboard across world-model variants.">
-            </a>
+            <img src="assets/roleworld.webp" width="1507" height="433" loading="lazy" alt="Observed and predicted task-role masks for Pick and Place and Wipe Whiteboard across world-model variants.">
             <figcaption>Observed frames and action-conditioned predictions across RoleWorld variants. The corner labels report mask intersection over union against the ground truth.</figcaption>
           </figure>
         </details>
       </div>
     </section>
 
-    <section class="section shell" id="results" aria-labelledby="results-heading">
-      <div class="section-intro">
-        <div class="section-heading">
-          <h2 id="results-heading">Real-Robot Results</h2>
+    <section class="section section-tinted" id="results" aria-labelledby="results-heading">
+      <div class="shell">
+        <div class="section-intro">
+          <div class="section-heading">
+            <h2 id="results-heading">Real-Robot Results</h2>
+          </div>
+          <p class="section-lead">We evaluate on a Franka Research 3 across six manipulation tasks, using 30 demonstrations per task for RoleWorld adaptation and early RL training.</p>
         </div>
-        <p class="section-lead">We evaluate on a Franka Research 3 across six manipulation tasks, using 30 demonstrations per task for RoleWorld adaptation and early RL training.</p>
-      </div>
 
-      <div class="result-charts" aria-label="Mean results across six tasks">
-        <section class="chart" aria-labelledby="success-chart">
-          <h3 id="success-chart">Task success rate</h3>
-          <p class="chart-unit">Mean across six tasks</p>
-          <dl>
-            <div><dt>HIL-SERL</dt><dd><span class="bar-track" aria-hidden="true"><span style="--bar: 82.3%"></span></span><strong>82.3%</strong></dd></div>
-            <div><dt>UniIntervene</dt><dd><span class="bar-track" aria-hidden="true"><span style="--bar: 89.6%"></span></span><strong>89.6%</strong></dd></div>
-            <div class="ours"><dt>TrustIntervene</dt><dd><span class="bar-track" aria-hidden="true"><span style="--bar: 93.8%"></span></span><strong>93.8%</strong></dd></div>
-          </dl>
-        </section>
-        <section class="chart" aria-labelledby="human-chart">
-          <h3 id="human-chart">Human intervention rate</h3>
-          <p class="chart-unit">Share of training steps under human control</p>
-          <dl>
-            <div><dt>HIL-SERL</dt><dd><span class="bar-track" aria-hidden="true"><span style="--bar: 39.5%"></span></span><strong>39.5%</strong></dd></div>
-            <div><dt>UniIntervene</dt><dd><span class="bar-track" aria-hidden="true"><span style="--bar: 22.6%"></span></span><strong>22.6%</strong></dd></div>
-            <div class="ours"><dt>TrustIntervene</dt><dd><span class="bar-track" aria-hidden="true"><span style="--bar: 13.6%"></span></span><strong>13.6%</strong></dd></div>
-          </dl>
-        </section>
-      </div>
-
-      <h3 class="gallery-heading">Six manipulation tasks</h3>
-      <div class="task-grid" aria-label="Six manipulation tasks">
-        <figure><img src="assets/pushing-drawer.webp" width="238" height="187" loading="lazy" alt="The gripper pushes the blue knob of a red drawer."><figcaption>Pushing Drawer</figcaption></figure>
-        <figure><img src="assets/cube-insertion.webp" width="237" height="187" loading="lazy" alt="The gripper aligns a metal insert above a black socket."><figcaption>Cube Insertion</figcaption></figure>
-        <figure><img src="assets/wipe-whiteboard.webp" width="241" height="187" loading="lazy" alt="The robot presses an eraser against a whiteboard."><figcaption>Wipe Whiteboard</figcaption></figure>
-        <figure><img src="assets/pick.webp" width="238" height="191" loading="lazy" alt="The gripper holds a cucumber above a plate with an apple."><figcaption>Pick</figcaption></figure>
-        <figure><img src="assets/pick-and-place.webp" width="237" height="191" loading="lazy" alt="The gripper carries a cucumber toward a plate."><figcaption>Pick and Place</figcaption></figure>
-        <figure><img src="assets/assembly.webp" width="241" height="191" loading="lazy" alt="The gripper lowers a yellow ring onto an upright peg."><figcaption>Assembly</figcaption></figure>
-      </div>
-
-      <details class="disclosure">
-        <summary>View per-task results</summary>
-        <div class="table-scroll" tabindex="0" role="region" aria-label="Per-task comparison table">
-          <table>
-            <caption>Success, human intervention, and agent intervention rates in percent.</caption>
-            <thead>
-              <tr><th scope="col">Method</th><th scope="col">Pushing</th><th scope="col">Insertion</th><th scope="col">Wiping</th><th scope="col">Pick</th><th scope="col">Pick &amp; Place</th><th scope="col">Assembly</th><th scope="col">Mean</th></tr>
-            </thead>
-            <tbody>
-              <tr class="metric-row"><th scope="rowgroup" colspan="8">Task success rate</th></tr>
-              <tr><th scope="row">HIL-SERL</th><td>93.8</td><td>87.5</td><td>81.3</td><td>81.3</td><td>75.0</td><td>75.0</td><td>82.3</td></tr>
-              <tr><th scope="row">UniIntervene</th><td>100.0</td><td>93.8</td><td>93.8</td><td>87.5</td><td>81.3</td><td>81.3</td><td>89.6</td></tr>
-              <tr class="ours"><th scope="row">TrustIntervene</th><td>100.0</td><td>100.0</td><td>100.0</td><td>93.8</td><td>87.5</td><td>81.3</td><td>93.8</td></tr>
-            </tbody>
-            <tbody>
-              <tr class="metric-row"><th scope="rowgroup" colspan="8">Human intervention rate</th></tr>
-              <tr><th scope="row">HIL-SERL</th><td>44.4</td><td>45.9</td><td>22.9</td><td>32.7</td><td>49.5</td><td>41.3</td><td>39.5</td></tr>
-              <tr><th scope="row">UniIntervene</th><td>18.4</td><td>22.1</td><td>18.8</td><td>23.5</td><td>21.0</td><td>31.5</td><td>22.6</td></tr>
-              <tr class="ours"><th scope="row">TrustIntervene</th><td>12.0</td><td>11.9</td><td>15.6</td><td>13.1</td><td>10.8</td><td>18.1</td><td>13.6</td></tr>
-            </tbody>
-            <tbody>
-              <tr class="metric-row"><th scope="rowgroup" colspan="8">Agent intervention rate</th></tr>
-              <tr><th scope="row">UniIntervene</th><td>30.6</td><td>32.3</td><td>25.8</td><td>31.5</td><td>34.0</td><td>32.5</td><td>31.1</td></tr>
-              <tr><th scope="row">TrustIntervene (L1)</th><td>4.9</td><td>27.8</td><td>11.2</td><td>13.9</td><td>17.6</td><td>13.6</td><td>14.8</td></tr>
-              <tr><th scope="row">TrustIntervene (L2)</th><td>33.3</td><td>8.8</td><td>25.2</td><td>7.5</td><td>15.0</td><td>27.0</td><td>19.5</td></tr>
-            </tbody>
-          </table>
+        <div class="result-charts" aria-label="Mean results across six tasks">
+          <section class="chart" aria-labelledby="success-chart">
+            <h3 id="success-chart">Task success rate</h3>
+            <p class="chart-unit">Mean across six tasks</p>
+            <dl>
+              <div><dt>HIL-SERL</dt><dd><span class="bar-track" aria-hidden="true"><span style="--bar: 82.3%"></span></span><strong>82.3%</strong></dd></div>
+              <div><dt>UniIntervene</dt><dd><span class="bar-track" aria-hidden="true"><span style="--bar: 89.6%"></span></span><strong>89.6%</strong></dd></div>
+              <div class="ours"><dt>TrustIntervene</dt><dd><span class="bar-track" aria-hidden="true"><span style="--bar: 93.8%"></span></span><strong>93.8%</strong></dd></div>
+            </dl>
+          </section>
+          <section class="chart" aria-labelledby="human-chart">
+            <h3 id="human-chart">Human intervention rate</h3>
+            <p class="chart-unit">Share of training steps under human control</p>
+            <dl>
+              <div><dt>HIL-SERL</dt><dd><span class="bar-track" aria-hidden="true"><span style="--bar: 39.5%"></span></span><strong>39.5%</strong></dd></div>
+              <div><dt>UniIntervene</dt><dd><span class="bar-track" aria-hidden="true"><span style="--bar: 22.6%"></span></span><strong>22.6%</strong></dd></div>
+              <div class="ours"><dt>TrustIntervene</dt><dd><span class="bar-track" aria-hidden="true"><span style="--bar: 13.6%"></span></span><strong>13.6%</strong></dd></div>
+            </dl>
+          </section>
         </div>
-      </details>
 
-      <article class="case-study">
-        <h3>Recovering from a premature grasp</h3>
-        <p>In a representative Pick and Place episode, the gripper closes before reaching the cucumber. L1 reopens the gripper and approaches the object. L2 then completes the grasp and carry along a demonstration, and the run finishes without human takeover.</p>
-        <figure class="paper-figure">
-          <a href="assets/recovery-case.webp" target="_blank" rel="noopener" aria-label="Open full-size Pick and Place comparison">
+        <h3 class="gallery-heading">Success rate by task</h3>
+        <div class="task-grid" aria-label="Six manipulation tasks">
+          <figure><img src="assets/pushing-drawer.webp" width="238" height="187" loading="lazy" alt="The gripper pushes the blue knob of a red drawer."><figcaption>Pushing Drawer<strong>100.0%</strong></figcaption></figure>
+          <figure><img src="assets/cube-insertion.webp" width="237" height="187" loading="lazy" alt="The gripper aligns a metal insert above a black socket."><figcaption>Cube Insertion<strong>100.0%</strong></figcaption></figure>
+          <figure><img src="assets/wipe-whiteboard.webp" width="241" height="187" loading="lazy" alt="The robot presses an eraser against a whiteboard."><figcaption>Wipe Whiteboard<strong>100.0%</strong></figcaption></figure>
+          <figure><img src="assets/pick.webp" width="238" height="191" loading="lazy" alt="The gripper holds a cucumber above a plate with an apple."><figcaption>Pick<strong>93.8%</strong></figcaption></figure>
+          <figure><img src="assets/pick-and-place.webp" width="237" height="191" loading="lazy" alt="The gripper carries a cucumber toward a plate."><figcaption>Pick and Place<strong>87.5%</strong></figcaption></figure>
+          <figure><img src="assets/assembly.webp" width="241" height="191" loading="lazy" alt="The gripper lowers a yellow ring onto an upright peg."><figcaption>Assembly<strong>81.3%</strong></figcaption></figure>
+        </div>
+
+        <details class="disclosure">
+          <summary>View per-task results</summary>
+          <div class="table-scroll" tabindex="0" role="region" aria-label="Per-task comparison table">
+            <table>
+              <caption>Success, human intervention, and agent intervention rates in percent.</caption>
+              <thead>
+                <tr><th scope="col">Method</th><th scope="col">Pushing</th><th scope="col">Insertion</th><th scope="col">Wiping</th><th scope="col">Pick</th><th scope="col">Pick &amp; Place</th><th scope="col">Assembly</th><th scope="col">Mean</th></tr>
+              </thead>
+              <tbody>
+                <tr class="metric-row"><th scope="rowgroup" colspan="8">Task success rate</th></tr>
+                <tr><th scope="row">HIL-SERL</th><td>93.8</td><td>87.5</td><td>81.3</td><td>81.3</td><td>75.0</td><td>75.0</td><td>82.3</td></tr>
+                <tr><th scope="row">UniIntervene</th><td>100.0</td><td>93.8</td><td>93.8</td><td>87.5</td><td>81.3</td><td>81.3</td><td>89.6</td></tr>
+                <tr class="ours"><th scope="row">TrustIntervene</th><td>100.0</td><td>100.0</td><td>100.0</td><td>93.8</td><td>87.5</td><td>81.3</td><td>93.8</td></tr>
+              </tbody>
+              <tbody>
+                <tr class="metric-row"><th scope="rowgroup" colspan="8">Human intervention rate</th></tr>
+                <tr><th scope="row">HIL-SERL</th><td>44.4</td><td>45.9</td><td>22.9</td><td>32.7</td><td>49.5</td><td>41.3</td><td>39.5</td></tr>
+                <tr><th scope="row">UniIntervene</th><td>18.4</td><td>22.1</td><td>18.8</td><td>23.5</td><td>21.0</td><td>31.5</td><td>22.6</td></tr>
+                <tr class="ours"><th scope="row">TrustIntervene</th><td>12.0</td><td>11.9</td><td>15.6</td><td>13.1</td><td>10.8</td><td>18.1</td><td>13.6</td></tr>
+              </tbody>
+              <tbody>
+                <tr class="metric-row"><th scope="rowgroup" colspan="8">Agent intervention rate</th></tr>
+                <tr><th scope="row">UniIntervene</th><td>30.6</td><td>32.3</td><td>25.8</td><td>31.5</td><td>34.0</td><td>32.5</td><td>31.1</td></tr>
+                <tr><th scope="row">TrustIntervene (L1)</th><td>4.9</td><td>27.8</td><td>11.2</td><td>13.9</td><td>17.6</td><td>13.6</td><td>14.8</td></tr>
+                <tr><th scope="row">TrustIntervene (L2)</th><td>33.3</td><td>8.8</td><td>25.2</td><td>7.5</td><td>15.0</td><td>27.0</td><td>19.5</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </details>
+
+        <article class="case-study">
+          <h3>Recovering from a premature grasp</h3>
+          <p>In a representative Pick and Place episode, the gripper closes before reaching the cucumber. L1 reopens the gripper and approaches the object. L2 then completes the grasp and carry along a demonstration, and the run finishes without human takeover.</p>
+          <figure class="paper-figure">
             <img src="assets/recovery-case.webp" width="2300" height="804" loading="lazy" alt="Pick and Place keyframes and relation-distance traces for TrustIntervene, UniIntervene, and HIL-SERL.">
-          </a>
-          <figcaption>Keyframes and image-plane distances for one episode per method. The distances track the approach to the cucumber and the carry toward the plate.</figcaption>
-        </figure>
-      </article>
+            <figcaption>Keyframes and image-plane distances for one episode per method. The distances track the approach to the cucumber and the carry toward the plate.</figcaption>
+          </figure>
+        </article>
 
-      <div class="evidence-panel">
-        <div>
-          <h3>Intervention quality</h3>
-          <p>Across executed four-action intervention windows, the fraction in which both measured progress and relation quality regressed fell from <strong>12.2% to 5.3%</strong> versus UniIntervene. Episodes with human takeover after an agent intervention fell from <strong>37.0% to 28.2%</strong>.</p>
-          <p>On Cube Insertion, removing certification increased the human intervention rate from <strong>11.9% to 20.8%</strong> in the component ablation.</p>
-        </div>
-        <figure class="paper-figure">
-          <a href="assets/intervention-outcomes.webp" target="_blank" rel="noopener" aria-label="Open full-size intervention outcomes">
+        <div class="evidence-panel">
+          <div>
+            <h3>Intervention quality</h3>
+            <p>Across executed four-action intervention windows, the fraction in which both measured progress and relation quality regressed fell from <strong>12.2% to 5.3%</strong> versus UniIntervene. Episodes with human takeover after an agent intervention fell from <strong>37.0% to 28.2%</strong>.</p>
+            <p>On Cube Insertion, removing certification increased the human intervention rate from <strong>11.9% to 20.8%</strong> in the component ablation.</p>
+          </div>
+          <figure class="paper-figure">
             <img src="assets/intervention-outcomes.webp" width="1515" height="1800" loading="lazy" alt="Progress and relation gains of executed intervention windows, alongside 3D end-effector paths for TrustIntervene and UniIntervene.">
-          </a>
-          <figcaption>Executed interventions positioned by measured progress and relation gains.</figcaption>
-        </figure>
+            <figcaption>Executed interventions positioned by measured progress and relation gains.</figcaption>
+          </figure>
+        </div>
       </div>
     </section>
 
-    <section class="section section-tinted" id="citation" aria-labelledby="citation-heading">
+    <section class="section" id="citation" aria-labelledby="citation-heading">
       <div class="shell citation-shell">
         <div class="section-heading">
           <h2 id="citation-heading">BibTeX</h2>
