@@ -269,7 +269,20 @@
 
   <footer class="shell site-footer">
     <span>TrustIntervene</span>
+    <a href="privacy.html">Privacy</a>
     <a href="#top">Back to top</a>
   </footer>
+
+  <script>
+    // Count visits on the published project page without rendering a map.
+    if (location.origin === 'https://liuzeyi25.github.io' &&
+        ['/TrustIntervene-website/', '/TrustIntervene-website/index.html'].includes(location.pathname) &&
+        !navigator.globalPrivacyControl && navigator.doNotTrack !== '1') {
+      const visitorMap = new Image();
+      visitorMap.referrerPolicy = 'strict-origin';
+      visitorMap.fetchPriority = 'low';
+      visitorMap.src = 'https://mapmyvisitors.com/map.png?d=izwGsFn4FSSA31w3pRZFwbJPOdlHjaNPILZsaEGV0fk&cl=ffffff';
+    }
+  </script>
 </body>
 </html>
